@@ -138,7 +138,7 @@ A highly motivated and adaptable professional **transitioning into software engi
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=avneeshku21&theme=react-dark&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=avneeshku21&theme=react-dark&hide_border=true)](https://github.com/avneeshku21/github-readme-activity-graph)
 
 </div>
 
