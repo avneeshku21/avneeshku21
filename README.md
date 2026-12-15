@@ -110,13 +110,15 @@ A highly motivated and adaptable professional **transitioning into software engi
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=avneeshku21&show_icons=true&theme=react&hide_border=true&count_private=true&include_all_commits=true" alt="Avneesh's GitHub Stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=avneeshku21&show_icons=true&theme=react&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=1800" alt="Avneesh's GitHub Stats" height="165"/>
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avneeshku21&layout=compact&theme=react&hide_border=true" alt="Top Languages" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=avneeshku21&layout=compact&theme=react&hide_border=true&cache_seconds=1800" alt="Top Languages" height="165"/>
 
-<br/><br/>
+</div>
 
-<img src="https://streak-stats.demolab.com/?user=avneeshku21&theme=react&hide_border=true" alt="GitHub Streak"/>
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=avneeshku21&theme=react&hide_border=true)](https://git.io/streak-stats)
 
 </div>
 
@@ -126,9 +128,7 @@ A highly motivated and adaptable professional **transitioning into software engi
 
 <div align="center">
 
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=avneeshku21&theme=tokyonight&no-frame=true&no-bg=true&column=7&row=1&margin-w=10&margin-h=10" alt="GitHub Trophies"/>
-</a>
+[![trophy](https://github-profile-trophy.vercel.app/?username=avneeshku21&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10&margin-h=10)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -138,4 +138,28 @@ A highly motivated and adaptable professional **transitioning into software engi
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.ver
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=avneeshku21&theme=react-dark&bg_color=0d1117&color=61dafb&line=61dafb&point=ffffff&area=true&area_color=61dafb&hide_border=true&custom_title=Avneesh%27s%20Contribution%20Graph)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+
+</div>
+
+### 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/avneeshku21/avneeshku21/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/avneeshku21/avneeshku21/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/avneeshku21/avneeshku21/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 *"The best way to learn is to build. Keep shipping."*
+
+⭐ **If you find my work useful, consider giving a star!** ⭐
+
+</div>
