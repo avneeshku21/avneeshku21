@@ -1,3 +1,4 @@
+
 ![MasterHead](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)
 
 <div align="center">
@@ -19,16 +20,16 @@
 
 <img align="right" alt="Coding" width="360" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
 
-A highly motivated and adaptable professional **transitioning into software engineering**, passionate about the CSE industry and eager to make a real impact. I bring transferable skills, a hunger for continuous learning, and a commitment to growing with every project.
+A motivated and adaptable software developer passionate about building practical applications and continuously improving my technical skills.
 
 - 🔭 Currently working on **ReactJS Projects**
-- 🌱 Actively learning **MERN Stack · Full Stack Web Dev · Python · Django**
+- 🌱 Actively learning **MERN Stack · Full Stack Web Development · Python · Django**
 - 🧠 Future goals: **Data Science · Machine Learning · Artificial Intelligence**
-- 👯 Looking to collaborate on **Frontend Projects**
+- 👯 Looking to collaborate on **Frontend & Full Stack Projects**
 - 📝 I write tech articles on [Insight Tech Journal](https://www.insight.com/en_US/content-and-resources/tech-journal/all-articles/software.html)
 - 💬 Ask me about **ReactJS · JavaScript · HTML · CSS · Node.js**
 - 📫 Reach me at **kaviikumarr010@gmail.com**
-- ⚡ Fun fact: **I'm an A+ve Guy 😎😎**
+- ⚡ Fun fact: **I'm an A+ve Guy 😎**
 
 <br clear="right"/>
 
@@ -38,13 +39,13 @@ A highly motivated and adaptable professional **transitioning into software engi
 
 <p align="left">
 <a href="https://www.codechef.com/users/cout_av0021" target="_blank">
-  <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
 </a>
 <a href="https://www.hackerrank.com/@kavneesh9045" target="_blank">
-  <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
+<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
 </a>
 <a href="mailto:kaviikumarr010@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
 </p>
 
@@ -53,60 +54,65 @@ A highly motivated and adaptable professional **transitioning into software engi
 ## 🛠️ Languages & Tools
 
 ### 🎨 Frontend
+
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40" alt="React"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40" alt="HTML5"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40" alt="CSS3"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" width="40" height="40" alt="Bootstrap"/>
+<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" height="40" alt="Tailwind CSS"/>
 </p>
 
 ### ⚙️ Backend & Runtime
+
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40" height="40" alt="Node.js"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
+<img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="40" height="40" alt="Django"/>
 </p>
 
 ### 🗄️ Databases
+
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
-  <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="SQL Server" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40" height="40" alt="MongoDB"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40" alt="MySQL"/>
+<img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="40" height="40" alt="SQL Server"/>
 </p>
 
-### 🔧 Languages & Tools
+### 🔧 Programming Languages & Tools
+
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40" alt="C"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++"/>
+<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40" alt="Git"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40" alt="Linux"/>
 </p>
 
 ### 📊 Data Science & ML (Learning)
+
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="OpenCV" width="40" height="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-Learn" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"/>
+<img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" width="40" height="40" alt="OpenCV"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" height="40" alt="Scikit-Learn"/>
 </p>
 
 ---
 
 ## 🗺️ Learning Roadmap
 
-```
+```text
 ✅ HTML · CSS · JavaScript · Bootstrap · Tailwind
-✅ React.js · Node.js · Express.js · MongoDB  (MERN Stack)
+✅ React.js · Node.js · Express.js · MongoDB (MERN Stack)
 ✅ C · C++ · MySQL · Git · Linux
-🔄 Python · Django  (In Progress)
-🔄 Full Stack Web Development  (In Progress)
-⏳ Data Science · Machine Learning · AI  (Coming Soon)
+🔄 Python · Django (In Progress)
+🔄 Full Stack Web Development (In Progress)
+⏳ Data Science · Machine Learning · AI (Coming Soon)
 ```
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -114,9 +120,12 @@ A highly motivated and adaptable professional **transitioning into software engi
 
 </div>
 
+---
+
+## 🔥 GitHub Contribution Streak
+
 <div align="center">
 
-<!-- Total Contributions (public + private, since account creation) -->
 [![GitHub Streak](https://streak-stats.demolab.com?user=avneeshku21&theme=react&hide_border=true)](https://git.io/streak-stats)
 
 </div>
@@ -127,7 +136,7 @@ A highly motivated and adaptable professional **transitioning into software engi
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=avneeshku21&theme=onedark&no-frame=true&no-bg=true&margin-w=15&margin-h=15&column=7&row=1)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=avneeshku21&theme=onedark&no-frame=true&no-bg=true&margin-w=15&margin-h=15&column=7&row=1)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -137,6 +146,16 @@ A highly motivated and adaptable professional **transitioning into software engi
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/61dafb/avneeshku21" alt="Avneesh's GitHub Contribution Calendar" width="95%"/>
+[![Avneesh's GitHub Activity Graph](https://ghchart.rshah.org/61dafb/avneeshku21)](https://github.com/avneeshku21)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💻 Keep Learning · Keep Building · Keep Growing 🚀
+
+**Thanks for visiting my profile!**
 
 </div>
