@@ -122,7 +122,7 @@ A motivated and adaptable software developer passionate about building practical
 
 ---
 
-## 🔥 GitHub Contribution Streak
+## GitHub Contribution Streak
 
 <div align="center">
 
