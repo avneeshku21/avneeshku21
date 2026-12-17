@@ -23,7 +23,7 @@
 A motivated and adaptable software developer passionate about building practical applications and continuously improving my technical skills.
 
 - 🔭 Currently working on **ReactJS Projects**
-- 🌱 Actively learning **MERN Stack · Full Stack Web Development · Python · Django**
+- 🌱 Actively learning **MERN Stack · Full Stack Web Development · Python · Django ERP System (Eduction)**
 - 🧠 Future goals: **Data Science · Machine Learning · Artificial Intelligence**
 - 👯 Looking to collaborate on **Frontend & Full Stack Projects**
 - 📝 I write tech articles on [Insight Tech Journal](https://www.insight.com/en_US/content-and-resources/tech-journal/all-articles/software.html)
